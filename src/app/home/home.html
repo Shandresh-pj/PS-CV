@@ -1,0 +1,506 @@
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-blurredc fixed-top" [ngClass]="{'navbar-scrolled': isScrolled}">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#home"><b>Shandresh P.J</b></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <!-- Push nav items to the right with ms-auto -->
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="#home"><b>Home</b></a>
+        </li>
+        <!-- <li class="nav-item">
+          <a class="nav-link" href="experience">Experience</b></a>
+        </li> -->
+        <li class="nav-item">
+          <a class="nav-link" (click)="scrollTo('projects')"><b>Projects</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#technicalskills"><b>Technical Skills</b></a>
+        </li>
+          <li class="nav-item">
+            <a class="nav-link" (click)="scrollTo('contact')"><b>Contact</b></a>
+          </li>
+
+        <!-- <li>
+          <label class="switch">
+            <input type="checkbox" [checked]="isDark()" (change)="toggleTheme($event)" />
+            <span class="slider">
+              <div class="star star_1"></div>
+              <div class="star star_2"></div>
+              <div class="star star_3"></div>
+
+              <svg viewBox="0 0 16 16" class="cloud_1 cloud">
+                <path transform="matrix(.77976 0 0 .78395-299.99-418.63)" fill="#fff"
+                  d="m391.84 540.91c-.421-.329-.949-.524-1.523-.524-1.351 0-2.451 1.084-2.485 2.435-1.395.526-2.388 1.88-2.388 3.466 0 1.874 1.385 3.423 3.182 3.667v.034h12.73v-.006c1.775-.104 3.182-1.584 3.182-3.395 0-1.747-1.309-3.186-2.994-3.379.007-.106.011-.214.011-.322 0-2.707-2.271-4.901-5.072-4.901-2.073 0-3.856 1.202-4.643 2.925">
+                </path>
+              </svg>
+            </span>
+          </label>
+        </li> -->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- End -->
+
+<!-- Banner -->
+<div id="home" class="hero-section">
+  <div class="container">
+    <div class="row align-items-center justify-content-center text-center text-md-start">
+      <div class="col-12 col-md-6 col-lg-6 d-flex flex-column justify-content-center">
+        <h1 class="Heading">Building Exceptional Digital Experiences</h1>
+        <h6 class="Content">
+          A dedicated Web Developer with 1.5 years of experience in Angular Frontend development, seeking
+          a responsible role in a growth-oriented organization. I aim to utilize my technical skills, problemsolving
+          abilities, and continuous learning mindset to contribute effectively to organizational success
+          while achieving personal and professional growth
+        </h6>
+
+        <div class="d-flex justify-content-center mt-4">
+          <button (click)="scrollTo('projects')" class="btn me-5">Projects</button>
+          <button (click)="scrollTo('contact')" class="btn1">Contact Me</button>
+        </div>
+
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-6 d-flex justify-content-center mt-4 mt-md-0">
+        <div class="card d-flex align-items-end justify-content-center Banner_Card">
+          <img class="Banner_image img-fluid " src="images/frame.jpeg" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- End -->
+
+<!-- Experience -->
+<!-- <div class="container "> 
+
+  <h2 class="Headings">Experience</h2>
+
+  <div class="row">
+
+    <div class="col-12">
+      <div class="card info-card">
+        <div class="card-title">
+          <h5><b>Web Developer</b></h5>
+        </div>
+
+        <div class="card-body">
+          
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div> -->
+<!-- End -->
+
+<!-- Projects -->
+<div id="projects" class="container mt-5">
+  <h2 class="Headings mb-4">Projects</h2>
+
+  <div class="row g-4 card-container">
+
+    <!-- Card 1 -->
+    <div class="col-12 col-md-6">
+      <div class="info-card">
+
+        <div class="d-flex align-items-center mb-3">
+          <p class="card-title mb-0">CT Employee Management</p>
+          <button class="Working_Year ms-auto">JULY 2024 - FEB 2025</button>
+        </div>
+
+        <div class="row align-items-center">
+          <div class="col-12 col-md-4 text-center">
+            <img class="Project_Images img-fluid" src="images/CT-1.png">
+          </div>
+
+          <div class="col-12 col-md-8">
+            <ul>
+              <li>Implemented secure role-based attendance system</li>
+              <li>Created dashboards for attendance and performance</li>
+              <li>Optimized Angular service API calls</li>
+              <li>Improved UI responsiveness</li>
+            </ul>
+            <button class="Project_Button"><img class="Project_Images_1" src="images/Languages/Angular-2.png">Angular
+              21</button>
+            <button class="Project_Button"><img class="Project_Images_1" src="images/Languages/Css.png">CSS</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-12 col-md-6">
+      <div class="info-card">
+
+        <div class="d-flex align-items-center mb-3">
+          <p class="card-title mb-0">TRYPDEK Car Rental Booking</p>
+          <button class="Working_Year ms-auto">FEB 2025 - JULY 2025</button>
+        </div>
+
+        <div class="row align-items-center">
+          <div class="col-12 col-md-4 text-center">
+            <img class="Project_Images img-fluid" src="images/TRYPDEK-1.jpeg">
+          </div>
+
+          <div class="col-12 col-md-8">
+            <ul>
+              <li>Developed booking dashboard and tracking</li>
+              <li>Implemented vehicle search & filters</li>
+              <li>Designed UI with Angular Material</li>
+              <li>Optimized change detection performance</li>
+            </ul>
+            <button class="Project_Button"><img class="Project_Images_1" src="images/Languages/Angular-2.png">Angular
+              20</button>
+            <button class="Project_Button"><img class="Project_Images_1" src="images/Languages/Css.png">CSS</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-12 col-md-6">
+      <div class="info-card">
+
+        <div class="d-flex align-items-center mb-3">
+          <p class="card-title mb-0">All-Lines Containers Bitting Platform</p>
+          <button class="Working_Year ms-auto">JULY 2025 - DEC 2025</button>
+        </div>
+
+        <div class="row align-items-center">
+          <div class="col-12 col-md-4 text-center">
+            <img class="Project_Images img-fluid" src="images/Alllines.png">
+          </div>
+
+          <div class="col-12 col-md-8">
+            <ul>
+              <li>Created bidding user interface with real-time updates</li>
+              <li>Developed vendor and client modules with secure login flows</li>
+              <li>Implemented form validations and dynamic data tables</li>
+              <li>Worked with REST APIs to fetch bid listings and results</li>
+              <li>Improved UI usability to simplify bidding proces</li>
+            </ul>
+            <button class="Project_Button"><img class="Project_Images_1" src="images/Languages/Angular.png">Angular
+              17</button>
+            <button class="Project_Button"><img class="Project_Images_1" src="images/Languages/Css.png">CSS</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- End -->
+
+<!-- Technical Skills -->
+<div id="technicalskills" class="container mt-5 d-flex justify-content-center">
+  <button class="gradient-button">
+    <span class="gradient-text">My Technical Skills</span>
+  </button>
+</div>
+
+<div class="container mt-4">
+
+  <div class="row justify-content-center text-center">
+    <div class="col-lg col-md col-6 col-sm-3 mb-2">
+      <button class="Technical_btn w-100" [ngClass]="{'active' : TechnicalSkills_Category === 'All'}"
+        (click)="Technical_Skills_Category('All')">All</button>
+    </div>
+
+    <div class="col-lg col-md col-6 col-sm-3 mb-2">
+      <button class="Technical_btn w-100" [ngClass]="{'active' : TechnicalSkills_Category === 'Frontend'}"
+        (click)="Technical_Skills_Category('Frontend')">Frontend</button>
+    </div>
+
+    <div class="col-lg col-md col-6 col-sm-3 mb-2">
+      <button class="Technical_btn w-100" [ngClass]="{'active' : TechnicalSkills_Category === 'Backend'}"
+        (click)="Technical_Skills_Category('Backend')">Backend</button>
+    </div>
+
+    <div class="col-lg col-md col-6 col-sm-3 mb-2">
+      <button class="Technical_btn w-100" [ngClass]="{'active' : TechnicalSkills_Category === 'Database'}"
+        (click)="Technical_Skills_Category('Database')">Database</button>
+    </div>
+
+    <div class="col-lg col-md col-6 col-sm-3 mb-2">
+      <button class="Technical_btn w-100" [ngClass]="{'active' : TechnicalSkills_Category === 'Cloud'}"
+        (click)="Technical_Skills_Category('Cloud')">Cloud</button>
+    </div>
+
+    <div class="col-lg col-md col-6 col-sm-3 mb-2">
+      <button class="Technical_btn w-100" [ngClass]="{'active' : TechnicalSkills_Category === 'OperatingSystem'}"
+        (click)="Technical_Skills_Category('OperatingSystem')">Operating System</button>
+    </div>
+
+    <div class="col-lg col-md col-6 col-sm-3 mb-2">
+      <button class="Technical_btn w-100" [ngClass]="{'active' : TechnicalSkills_Category === 'Tools'}"
+        (click)="Technical_Skills_Category('Tools')">Tools</button>
+    </div>
+  </div>
+
+  <div class="row mt-3">
+    @if(frontend){
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-1">
+        <img class="image-1" src="images/Languages/Html.png" alt="Card Image">
+
+        <p class="text-center">Html</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-2">
+        <img class="image-2" src="images/Languages/Css.png" alt="Card Image">
+
+        <p class="text-center">CSS</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-3">
+        <img class="image-3" src="images/Languages/js.png" alt="Card Image">
+
+        <p class="text-center">Java Script</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-4">
+        <img class="image-4" src="images/Languages/bootstrap.png" alt="Card Image">
+
+        <p class="text-center">Bootstrap</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-5">
+        <img class="image-5" src="images/Languages/Angular-2.png" alt="Card Image">
+
+        <p class="text-center">Angular</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-5">
+        <img class="image-5" src="images/Languages/Python.png" alt="Card Image">
+
+        <p class="text-center">Python</p>
+      </div>
+    </div>
+    }
+
+    @if(cloud){
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-6">
+        <img class="image-6" src="images/Languages/aws.png" alt="Card Image">
+
+        <p class="text-center">AWS</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-9">
+        <img class="image-9" src="images/Languages/cpanel.png" alt="Card Image">
+
+        <p class="text-center">Cpanel</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-10">
+        <img class="image-10" src="images/Languages/cloudflare.png" alt="Card Image">
+
+        <p class="text-center">Cloud Flare</p>
+      </div>
+    </div>
+
+    }
+
+    @if(operatingsystem){
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-7">
+        <img class="image-7" src="images/Languages/Centos.png" alt="Card Image">
+
+        <p class="text-center">Centos</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-8">
+        <img class="image-8" src="images/Languages/ubuntu.png" alt="Card Image">
+
+        <p class="text-center">Ubuntu</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-11">
+        <img class="image-11" src="images/Languages/linux.gif" alt="Card Image">
+
+        <p class="text-center">Linux</p>
+      </div>
+    </div>
+    }
+
+    @if(database){
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-12">
+        <img class="image-12" src="images/Languages/sql.png" alt="Card Image">
+
+        <p class="text-center">SQL</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-13">
+        <img class="image-13" src="images/Languages/my-sql.png" alt="Card Image">
+
+        <p class="text-center">MySQL</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-14">
+        <img class="image-14" src="images/Languages/mongo-db.png" alt="Card Image">
+
+        <p class="text-center">Mongo DB</p>
+      </div>
+    </div>
+    }
+
+    @if(backend){
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-15">
+        <img class="image-15" src="images/Languages/node-js.png" alt="Card Image">
+
+        <p class="text-center">Node JS</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-16">
+        <div class="image-16-1">
+          <img class="image-16" src="images/Languages/express-js.png" alt="Card Image">
+        </div>
+        <p class="text-center">Express JS</p>
+      </div>
+    </div>
+    }
+
+    @if(tools){
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-17">
+        <div class="mage-17-1">
+          <img class="image-17" src="images/Languages/git.png" alt="Card Image">
+        </div>
+        <p class="text-center">Git</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-18">
+        <img class="image-18" src="images/Languages/github.png" alt="Card Image">
+
+        <p class="text-center">GitHub</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-18">
+        <img class="image-18" src="images/Languages/gitlab.png" alt="Card Image">
+
+        <p class="text-center">GitLab</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-19">
+        <img class="image-19" src="images/Languages/Postman.png" alt="Card Image">
+
+        <p class="text-center">Postman</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-20">
+        <img class="image-20" src="images/Languages/vs-code.png" alt="Card Image">
+
+        <p class="text-center">VS Code</p>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-2 col-lg-2 d-flex justify-content-center">
+      <div class="card card-21">
+        <img class="image-21" src="images/Languages/Antigravity.png" alt="Card Image">
+
+        <p class="text-center">Antigravity</p>
+      </div>
+    </div>
+    }
+
+  </div>
+</div>
+<!-- End -->
+
+<div id="contact" class="container">
+  <div class="row card-container justify-content-center">
+
+    <div class="col-12 ">
+      <div class="exp-card text-center">
+        <h6> Have questions? Get in touch with me.</h6>
+
+        <div class="row">
+          <div class="col-12 col-md-4 col-lg-4">
+            <div class="exp-card">
+              <!-- Email -->
+              <div class="contact-item mb-3 feedback">
+                <a href="mailto:pjshandresh@gmail.com" class="contact-link">
+                  <i class="bi bi-envelope text-black fs-3"></i>
+                  <p class="mb-0 text-black feedback">pjshandresh@gmail.com</p>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4 col-lg-4">
+            <div class="exp-card">
+              <!-- Phone -->
+              <div class="contact-item mb-3 feedback">
+                <a href="tel:+91942000030" class="contact-link">
+                  <i class="bi bi-telephone text-danger fs-3"></i>
+                  <p class="mb-0 text-black feedback">+91 942000030</p>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 col-lg-4">
+            <div class="exp-card">
+              <!-- WhatsApp -->
+              <div class="contact-item feedback">
+                <a href="https://wa.me/91942000030" target="_blank" class="contact-link">
+                  <i class="bi bi-whatsapp text-success fs-3"></i>
+                  <p class="mb-0 text-black feedback">Chat on WhatsApp</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
